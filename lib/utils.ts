@@ -1,0 +1,1 @@
+export { formatFcfa } from './search';
